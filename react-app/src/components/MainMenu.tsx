@@ -13,6 +13,8 @@ const STATEHOUSE_HOME_URL = "https://mikecostarella.github.io/StatehouseHome/";
 
 // Statewide "State of Ohio" projects, surfaced as their own menu section.
 const OHIO_PAGES: { label: string; url: string }[] = [
+  { label: "Ambulance Services", url: "https://mikecostarella.github.io/OhioAmbulanceServices/" },
+  { label: "Hospitals", url: "https://mikecostarella.github.io/OhioHospitals/" },
   { label: "Brownfields", url: "https://mikecostarella.github.io/OhioBrownfields/" },
   { label: "Counties Hub", url: "https://mikecostarella.github.io/OhioCounties/" },
   { label: "Data Centers", url: "https://mikecostarella.github.io/OhioDataCenters/" },
