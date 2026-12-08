@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import type { Site } from "../types/site";
 import { displayName } from "../data/sites";
 import Highlight from "./Highlight";
+import CsvGate from "./CsvGate";
 
 type SortKey = "name" | "address" | "city" | "county" | "zip" | "id" | "reported";
 
@@ -49,9 +50,11 @@ export default function SiteTable({ sites, query, onShowOnMap, onExportCsv }: Pr
         <span>
           <b>{sites.length.toLocaleString()}</b> sites · click a row to see it on the map
         </span>
-        <button type="button" className="btn-secondary" onClick={onExportCsv}>
-          Download CSV
-        </button>
+        <CsvGate>
+          <button type="button" className="btn-secondary" onClick={onExportCsv}>
+            Download CSV
+          </button>
+        </CsvGate>
       </div>
       <div className="table-scroll">
         <table className="site-table">

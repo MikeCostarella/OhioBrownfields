@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { BASE_MAP_IDS, BASE_MAP_LABELS } from "../vendor/basemaps/basemaps";
 import type { BaseMapId } from "../vendor/basemaps/basemaps";
+import CsvGate from "./CsvGate";
 
 export type AppView = "map" | "table" | "counties" | "curated";
 // Base map choice comes from the shared fleet library (Streets / Aerial /
@@ -207,9 +208,11 @@ export default function MainMenu(p: Props) {
             <button type="button" role="menuitem" className="menu-item" onClick={act(p.onNearMe)}>
               Find sites near me
             </button>
-            <button type="button" role="menuitem" className="menu-item" onClick={act(p.onExportCsv)}>
-              Download CSV ({p.exportCount.toLocaleString()} sites)
-            </button>
+            <CsvGate>
+              <button type="button" role="menuitem" className="menu-item" onClick={act(p.onExportCsv)}>
+                Download CSV ({p.exportCount.toLocaleString()} sites)
+              </button>
+            </CsvGate>
             <button type="button" role="menuitem" className="menu-item" onClick={act(p.onFitOhio)}>
               Zoom to all of Ohio
             </button>

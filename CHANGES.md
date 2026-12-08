@@ -1,5 +1,14 @@
 # Changes
 
+## 2026-12-08 - CSV downloads obey the fleet-wide switch
+
+- Every Download CSV control is wrapped in `CsvGate` (`src/components/CsvGate.tsx`) and shows only when
+  `csvDownload` is `true` in `OhioCounties\react-app\public\fleet-flags.json`, read on start through the
+  vendored `src/vendor/fleet-flags`. Hidden unless the switch says show.
+- Help text that mentions the download keeps its wording and, while the switch is off, adds that the
+  download may be turned on by request and confirmation (`CsvOffNote`).
+- This hides the buttons only; the app's data files are still publicly readable.
+
 ## 2026-12-08 - link preview
 
 - `index.html` carries the link-preview tags (og:title, og:description, og:url, og:image, twitter:card),
