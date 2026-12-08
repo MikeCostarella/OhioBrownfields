@@ -1,5 +1,13 @@
 # Changes
 
+## 2026-12-08 - link preview
+
+- `index.html` carries the link-preview tags (og:title, og:description, og:url, og:image, twitter:card),
+  so a link shared on Facebook, LinkedIn or a messaging app shows a title, a sentence and a picture.
+- `react-app/public/og-image.png` (1200x630) is drawn from the app's own data by
+  `tools/make-og-image.py`: the county outlines with every EPA ACRES site as a dot, the site count and the four counties with the most. Re-run it when the data changes (needs Pillow).
+- Footer: the fleet's copyright line, between the data date and the build stamp.
+
 ## 2026-09-26 — Hand-picked sites
 
 - New hand-picked layer (teal diamonds) with 12 well-known former industrial

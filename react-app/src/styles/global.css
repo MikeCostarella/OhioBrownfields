@@ -306,6 +306,7 @@ mark { background: #ffe08a; color: inherit; border-radius: 2px; padding: 0 1px; 
   font-size: 0.7em; color: var(--text-muted-2); flex-shrink: 0; flex-wrap: wrap; gap: 6px;
 }
 #footer #build-time { color: var(--text-muted); }
+#footer #copyright { color: var(--text-muted); }
 
 /* ---- Mobile: Map / List toggle ---- */
 .view-toggle { display: none; }

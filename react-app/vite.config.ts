@@ -37,6 +37,8 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ["**/*.{js,css,html,png,svg,json}"],
+        // og-image.png is only for link previews (Facebook, LinkedIn); the app never shows it, so it is not precached.
+        globIgnores: ["**/og-image.png"],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         runtimeCaching: [
           {
