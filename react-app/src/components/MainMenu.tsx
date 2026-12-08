@@ -14,14 +14,25 @@ const STATEHOUSE_HOME_URL = "https://mikecostarella.github.io/StatehouseHome/";
 // Statewide "State of Ohio" projects, surfaced as their own menu section.
 const OHIO_PAGES: { label: string; url: string }[] = [
   { label: "Ambulance Services", url: "https://mikecostarella.github.io/OhioAmbulanceServices/" },
-  { label: "Hospitals", url: "https://mikecostarella.github.io/OhioHospitals/" },
   { label: "Brownfields", url: "https://mikecostarella.github.io/OhioBrownfields/" },
+  { label: "Cannabis Licenses", url: "https://mikecostarella.github.io/OhioCannabisLicenses/" },
+  { label: "Corrections", url: "https://mikecostarella.github.io/OhioCorrections/" },
   { label: "Counties Hub", url: "https://mikecostarella.github.io/OhioCounties/" },
+  { label: "Courts", url: "https://mikecostarella.github.io/OhioCourts/" },
   { label: "Data Centers", url: "https://mikecostarella.github.io/OhioDataCenters/" },
+  { label: "Elections (ballots)", url: "https://mikecostarella.github.io/OhioElections/" },
+  { label: "Health Insurers", url: "https://mikecostarella.github.io/OhioHealthInsurers/" },
+  { label: "Hospitals", url: "https://mikecostarella.github.io/OhioHospitals/" },
   { label: "Income Tax Map", url: "https://mikecostarella.github.io/OhioIncomeTaxes/" },
+  { label: "Jurisdictions", url: "https://mikecostarella.github.io/OhioJurisdictions/" },
   { label: "Learning Institutions", url: "https://mikecostarella.github.io/OhioLearningInstitutions/" },
+  { label: "Liquor Permits", url: "https://mikecostarella.github.io/OhioLiquorPermits/" },
   { label: "Public Libraries", url: "https://mikecostarella.github.io/OhioLibraries/" },
   { label: "Public Water Systems", url: "https://mikecostarella.github.io/OhioPublicWaterSystems/" },
+  { label: "School Districts", url: "https://mikecostarella.github.io/OhioSchoolDistricts/" },
+  { label: "Schools", url: "https://mikecostarella.github.io/OhioSchools/" },
+  { label: "Sports Venues", url: "https://mikecostarella.github.io/OhioSportsVenues/" },
+  { label: "State Vendors", url: "https://mikecostarella.github.io/OhioStateVendors/" },
 ].sort((a, b) => a.label.localeCompare(b.label));
 
 // Where the data comes from, and the programs that fund brownfield cleanup.
