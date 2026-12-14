@@ -15,6 +15,7 @@ const STATEHOUSE_HOME_URL = "https://mikecostarella.github.io/StatehouseHome/";
 // Statewide "State of Ohio" projects, surfaced as their own menu section.
 const OHIO_PAGES: { label: string; url: string }[] = [
   { label: "Ambulance Services", url: "https://mikecostarella.github.io/OhioAmbulanceServices/" },
+  { label: "Animal Facilities", url: "https://mikecostarella.github.io/OhioAnimalFacilities/" },
   { label: "Brownfields", url: "https://mikecostarella.github.io/OhioBrownfields/" },
   { label: "Cannabis Licenses", url: "https://mikecostarella.github.io/OhioCannabisLicenses/" },
   { label: "College Majors", url: "https://mikecostarella.github.io/OhioCollegeMajors/" },
@@ -36,6 +37,7 @@ const OHIO_PAGES: { label: string; url: string }[] = [
   { label: "Schools", url: "https://mikecostarella.github.io/OhioSchools/" },
   { label: "Sports Venues", url: "https://mikecostarella.github.io/OhioSportsVenues/" },
   { label: "State Vendors", url: "https://mikecostarella.github.io/OhioStateVendors/" },
+  { label: "Townships", url: "https://mikecostarella.github.io/OhioTownships/" },
 ].sort((a, b) => a.label.localeCompare(b.label));
 
 // Where the data comes from, and the programs that fund brownfield cleanup.
